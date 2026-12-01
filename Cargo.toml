@@ -54,7 +54,7 @@ aws-sdk-ssm = { version = "1.117.0", default-features = false, features = ["defa
 aws-sdk-appconfigdata = { version = "1.105.0", default-features = false, features = ["default-https-client", "rt-tokio"], optional = true }
 lambda_runtime = { version = "1", optional = true }
 paste = { version = "1.0.14", optional = true }
-opentelemetry-aws = { version = "0.21", optional = true }
+opentelemetry-aws = { version = "0.22", optional = true }
 thiserror = "2.0.19"
 
 [dev-dependencies]
